@@ -1,0 +1,9 @@
+# Downloaded at install time - never commit binaries or models
+*.gguf
+*.exe
+*.dll
+*.lib
+*.tmp
+build/
+models/
+adapters/
