@@ -9,7 +9,7 @@ No Python runtime.
 
 Double-click **`install-acestep-cpp.bat`**. That's it.
 
-It installs into `%USERPROFILE%\acestep-cpp` and:
+It installs into `C:\AI\Ace-StandAlone` and:
 
 1. Downloads the prebuilt Windows binaries from the upstream author's site
    (serveurperso.com) — `ace-server.exe` plus the GGML backends.
