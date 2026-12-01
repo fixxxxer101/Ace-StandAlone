@@ -31,8 +31,9 @@ git and are always fetched from their sources.
 
 ## Run
 
-Double-click the desktop shortcut (or `server.cmd` in the install folder),
-then open **http://localhost:8085** in a browser. Write a caption, set
+Double-click the desktop shortcut (or `start-ace-standalone.cmd` in the
+install folder). It starts the server with full paths and opens
+**http://localhost:8085** in your browser for you. Write a caption, set
 lyrics and metadata, generate, play, download.
 
 Models load on first request and swap automatically when you pick a
