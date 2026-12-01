@@ -1,7 +1,8 @@
 @echo off
 setlocal EnableExtensions
 title ACE-Step CPP - one-click setup
-set ROOT=C:\AI\Ace-StandAlone
+set ROOT=%~dp0
+set ROOT=%ROOT:~0,-1%
 set BINBASE=https://www.serveurperso.com/temp/acestep.cpp-win64
 set HFBASE=https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main
 set FAIL=
